@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#080d12"><title>OPERATION SHADOW</title>
+<link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+</head>
+<body><main id="game">
+<canvas id="world"></canvas>
+<header class="topbar"><div class="brand"><span class="brand-mark">OS</span><span>OPERATION <b>SHADOW</b><small>FIELD OPERATIONS DIVISION</small></span></div><div class="top-actions"><span id="mission-status">MISSION 01 · ACTIVE</span><button id="pause-btn">Ⅱ</button></div></header>
+<section class="hud"><div class="panel objective"><small>PRIMARY OBJECTIVE</small><strong id="objective-text">Recover the General's briefing file</strong><span id="objective-distance">Reach the blue marker</span></div><div class="panel agent"><small>FIELD AGENT</small><strong>OWEN</strong><span id="health-label">HEALTH 100%</span><div class="health"><i id="health-fill"></i></div><span id="ammo-label">PISTOL 12 / 48</span></div></section>
+<div id="toast"></div><div class="crosshair">+</div>
+<div class="controls"><div class="move-pad"><div class="pad-ring" id="move-pad"><div id="stick" class="stick"></div></div><small>MOVE</small></div><div class="action-pad">
+<button data-action="interact" class="primary">INTERACT</button><div class="action-row"><button data-action="aim">AIM</button><button data-action="shoot">FIRE</button><button data-action="reload">RELOAD</button></div><div class="action-row"><button data-action="jump">JUMP</button><button data-action="crouch">CROUCH</button><button data-action="weapon">SWAP</button></div><div class="action-row"><button data-action="drone">DRONE</button><button data-action="drone-up">DRONE ↑</button><button data-action="drone-down">DRONE ↓</button></div></div></div>
+<nav class="dock"><button data-panel="missions">MISSIONS</button><button data-panel="satellite">SATELLITE</button><button data-panel="gear">GEAR</button><button data-panel="audio">AUDIO LAB</button></nav>
+<section id="panel" class="overlay hidden"><div class="window"><div class="window-head"><div><small>OPERATION SHADOW</small><h2 id="panel-title">MISSIONS</h2></div><button id="close-panel">✕</button></div><div id="panel-content"></div></div></section>
+<section id="pause-screen" class="overlay hidden"><div class="window pause-window"><small>FIELD OPERATIONS DIVISION</small><h1>MISSION PAUSED</h1><p>Field position and mission state are preserved.</p><button id="resume-btn" class="wide primary">RESUME OPERATION</button></div></section>
+</main></body></html>
